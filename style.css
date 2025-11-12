@@ -1,0 +1,27 @@
+:root{
+  --bg:#071133;
+  --card:#071c40;
+  --accent:#4ec5ff;
+  --muted:#9fb7d6;
+  --glass: rgba(255,255,255,0.04);
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#03102a);color:var(--muted);margin:0;padding:18px}
+.wrap{max-width:980px;margin:0 auto}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.topbar h1{margin:0;color:var(--accent)}
+.primary{background:#0b2b55;color:white;border:0;padding:8px 12px;border-radius:9px;cursor:pointer}
+.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);padding:6px 10px;border-radius:8px;cursor:pointer}
+.panel{background:linear-gradient(180deg,var(--card), rgba(7,28,64,0.85));padding:14px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,0.6);margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.card{background:var(--glass);padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03)}
+.nft-img{width:100%;height:140px;object-fit:cover;border-radius:6px;background:#0b1220}
+.row{display:flex;gap:8px;align-items:center;margin-top:8px}
+input{padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--muted)}
+button{padding:8px 10px;border-radius:8px;border:0;background:rgba(255,255,255,0.04);color:var(--muted);cursor:pointer}
+.links a{color:var(--accent);text-decoration:none}
+.profile{color:var(--accent);text-decoration:none;margin-right:8px}
+.accent{background:var(--accent);color:#071133;border:0;padding:8px 12px;border-radius:9px;cursor:pointer}
+footer{color:#86a6cb;text-align:center;margin-top:8px}
+.small{font-size:13px}
+.muted{color:var(--muted)}

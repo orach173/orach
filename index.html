@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>orachNFT — Telegram Mini App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="https://unpkg.com/ton-inpage-provider/dist/ton-inpage-provider.min.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="left">
+        <button id="backBtn" class="ghost">← Назад</button>
+        <h1>orachNFT</h1>
+      </div>
+      <div class="right">
+        <div class="small muted">За детальною інформацією: <a id="profileLink" href="https://t.me/orachxxx" target="_blank">@orachxxx</a></div>
+        <button id="connectTG" class="primary">Підключити Telegram Wallet</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>Доступні Telegram NFT / Gifts</h2>
+        <div class="muted">Відкривайте посилання у Telegram для перегляду оригіналу та метаданих.</div>
+        <ul class="links">
+          <li><a href="https://t.me/gifts" target="_blank">Telegram Gifts — огляд</a></li>
+          <li><a href="https://t.me/collectibles" target="_blank">Collectibles / NFT</a></li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h3>NFT — Передати / Продати / Купити</h3>
+        <div id="nftGrid" class="grid"></div>
+      </section>
+
+      <section class="panel actions">
+        <h3>Швидка дія</h3>
+        <div class="row">
+          <input id="toAddr" placeholder="Адреса отримувача (EQ...)" />
+          <input id="amount" placeholder="Сума в TON" type="number" step="0.0001" />
+          <button id="transferBtn">Передати (TON)</button>
+          <button id="sellBtn">Продати (TON)</button>
+        </div>
+
+        <div style="margin-top:12px">
+          <button id="payStars" class="accent">Оплатити Зірками (Stars)</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Реальні транзакції TON через гаманець (Tonkeeper/Telegram Wallet). Кнопка «Купити» відкриває оплату в застосунку через бота <strong>@orachnftbot</strong> або робить TON-платіж.</small>
+    </footer>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
